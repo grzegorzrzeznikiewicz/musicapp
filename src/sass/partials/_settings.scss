@@ -1,0 +1,43 @@
+/* Colors */
+$color-bg: #1a1a1a;
+$color-bg-darker: #111111;
+$color-bg-light: #2a2a2a;
+$color-text: #ffffff;
+$color-text-muted: #999999;
+$color-text-dark: #666666;
+$color-accent: #e74c3c;
+$color-accent-green: #4caf50;
+$color-border: #333333;
+
+/* Typography */
+$font-main: 'Montserrat', sans-serif;
+$font-light: 300;
+$font-normal: 400;
+$font-medium: 500;
+$font-semibold: 600;
+$font-bold: 700;
+
+/* Spacing */
+$base-size: 8px;
+$content-max-width: 800px;
+
+/* Transitions */
+$transition: all 0.3s ease;
+
+/* Mixins */
+@mixin flex($direction: row, $align: center, $justify: center) {
+  display: flex;
+  flex-direction: $direction;
+  align-items: $align;
+  justify-content: $justify;
+}
+
+@mixin responsive($breakpoint) {
+  @if $breakpoint == mobile {
+    @media (max-width: 576px) { @content; }
+  } @else if $breakpoint == tablet {
+    @media (max-width: 768px) { @content; }
+  } @else if $breakpoint == desktop {
+    @media (max-width: 1024px) { @content; }
+  }
+}

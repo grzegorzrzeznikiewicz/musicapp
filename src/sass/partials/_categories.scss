@@ -1,0 +1,26 @@
+.categories {
+  @include flex(row, center, center);
+  flex-wrap: wrap;
+  gap: $base-size * 2;
+  margin-bottom: $base-size * 3;
+  padding-bottom: $base-size * 2;
+  border-bottom: 1px solid $color-border;
+
+  &__link {
+    font-size: 0.8rem;
+    font-weight: $font-normal;
+    color: $color-text-muted;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: $transition;
+
+    &:hover {
+      color: $color-text;
+    }
+
+    &--active {
+      color: $color-accent;
+      font-weight: $font-bold;
+    }
+  }
+}

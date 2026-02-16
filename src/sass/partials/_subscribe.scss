@@ -1,0 +1,113 @@
+.subscribe {
+  margin-top: $base-size * 4;
+  padding: $base-size * 5 $base-size * 3;
+  background-color: $color-bg-darker;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+
+  &__title {
+    font-size: 2rem;
+    font-weight: $font-bold;
+    letter-spacing: 5px;
+
+    margin-bottom: $base-size * 4;
+    color: $color-text;
+
+    @include responsive(mobile) {
+      font-size: 1.5rem;
+      letter-spacing: 3px;
+    }
+  }
+
+  &__content {
+    @include flex(row, flex-start, center);
+    gap: $base-size * 4;
+    max-width: 700px;
+    margin: 0 auto;
+
+    @include responsive(tablet) {
+      @include flex(column, center, center);
+    }
+  }
+
+  &__left {
+    @include flex(column, flex-start, flex-start);
+    gap: $base-size * 3;
+
+    @include responsive(tablet) {
+      align-items: center;
+    }
+  }
+
+  &__button {
+    display: inline-block;
+    padding: $base-size * 1.5 $base-size * 4;
+    background-color: $color-accent;
+    color: $color-text;
+    font-family: $font-main;
+    font-size: 0.75rem;
+    font-weight: $font-bold;
+    letter-spacing: 3px;
+
+    border: none;
+    cursor: pointer;
+    transition: $transition;
+
+    &:hover {
+      background-color: #c0392b;
+    }
+  }
+
+  &__artist {
+    @include flex(row, center, flex-start);
+    gap: $base-size * 2;
+  }
+
+  &__artist-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  &__artist-info {
+    text-align: left;
+  }
+
+  &__artist-name {
+    font-size: 1.2rem;
+    font-weight: $font-semibold;
+    color: $color-text;
+  }
+
+  &__right {
+    position: relative;
+    text-align: left;
+  }
+
+  &__album-label {
+    font-size: 0.7rem;
+    font-weight: $font-bold;
+    letter-spacing: 2px;
+
+    color: $color-text;
+    margin-bottom: calc($base-size / 2);
+  }
+
+  &__album-note {
+    font-size: 0.65rem;
+    font-weight: $font-light;
+    color: $color-text-muted;
+    margin-bottom: $base-size;
+  }
+
+  &__album-img {
+    width: 250px;
+    border-radius: 4px;
+
+    @include responsive(mobile) {
+      width: 100%;
+    }
+  }
+}

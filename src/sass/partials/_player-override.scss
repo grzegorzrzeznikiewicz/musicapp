@@ -1,0 +1,55 @@
+.green-audio-player {
+  background-color: $color-bg;
+  box-shadow: none;
+  border: none;
+}
+
+.green-audio-player .holder .play-pause-btn svg {
+  fill: $color-text;
+}
+
+.green-audio-player .slider .gap-progress {
+  background-color: $color-accent;
+}
+
+.green-audio-player .slider .gap-progress .pin {
+  background-color: $color-accent;
+}
+
+.green-audio-player .slider .slider__bar {
+  background-color: $color-border;
+}
+
+.green-audio-player .controls {
+  color: $color-text-muted;
+  font-family: $font-main;
+  font-size: 0.7rem;
+}
+
+.green-audio-player .controls .controls__slider {
+  background-color: $color-border;
+}
+
+.green-audio-player .controls .gap-progress {
+  background-color: $color-accent;
+}
+
+.green-audio-player .controls .gap-progress .pin {
+  background-color: $color-accent;
+}
+
+.green-audio-player .volume .volume__button svg {
+  fill: $color-text;
+}
+
+.green-audio-player .volume__slider {
+  background-color: $color-border;
+}
+
+.green-audio-player .volume__slider .gap-progress {
+  background-color: $color-accent;
+}
+
+.green-audio-player .volume__slider .gap-progress .pin {
+  background-color: $color-accent;
+}

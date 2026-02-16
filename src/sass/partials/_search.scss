@@ -1,0 +1,90 @@
+.search-form {
+  @include flex(column, center, center);
+  gap: $base-size * 2;
+  margin-bottom: $base-size * 3;
+
+  &__row {
+    @include flex(row, center, center);
+    gap: $base-size;
+  }
+
+  &__label {
+    font-size: 0.85rem;
+    font-weight: $font-medium;
+    color: $color-text;
+    min-width: 80px;
+    text-align: right;
+  }
+
+  &__input,
+  &__select {
+    padding: $base-size $base-size * 2;
+    background-color: $color-bg;
+    border: 1px solid $color-border;
+    color: $color-text;
+    font-family: $font-main;
+    font-size: 0.85rem;
+    outline: none;
+    transition: $transition;
+    min-width: 200px;
+
+    &:focus {
+      border-color: $color-text-muted;
+    }
+  }
+
+  &__select {
+    cursor: pointer;
+
+    option {
+      background-color: $color-bg;
+      color: $color-text;
+    }
+  }
+
+  &__button {
+    padding: $base-size $base-size * 3;
+    background-color: $color-accent-green;
+    color: $color-text;
+    font-family: $font-main;
+    font-size: 0.75rem;
+    font-weight: $font-bold;
+    letter-spacing: 2px;
+    border: none;
+    cursor: pointer;
+    transition: $transition;
+    margin-top: $base-size;
+
+    &:hover {
+      background-color: #388e3c;
+    }
+  }
+
+  @include responsive(mobile) {
+    &__row {
+      @include flex(column, stretch, center);
+      gap: calc($base-size / 2);
+      width: 100%;
+    }
+
+    &__label {
+      text-align: left;
+      min-width: auto;
+    }
+
+    &__input,
+    &__select {
+      min-width: auto;
+      width: 100%;
+    }
+  }
+}
+
+.search__results-info {
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: $font-light;
+  font-style: italic;
+  color: $color-text-muted;
+  margin-bottom: $base-size * 3;
+}

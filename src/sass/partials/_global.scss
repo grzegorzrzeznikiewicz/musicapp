@@ -1,0 +1,55 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background-color: $color-bg;
+  color: $color-text;
+  font-family: $font-main;
+  font-weight: $font-normal;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a {
+  color: $color-text;
+  text-decoration: none;
+  transition: $transition;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.page {
+  display: none;
+  padding: $base-size * 3 $base-size * 2;
+  max-width: $content-max-width;
+  margin: 0 auto;
+
+  &.active {
+    display: block;
+  }
+}
+
+.page__title {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: $font-semibold;
+  letter-spacing: 3px;
+  margin-bottom: $base-size * 3;
+}
+
+.text-uppercase {
+  text-transform: uppercase;
+}

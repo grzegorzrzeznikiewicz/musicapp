@@ -1,0 +1,43 @@
+.song-list {
+  width: 100%;
+}
+
+.song {
+  margin-bottom: $base-size * 3;
+  padding-bottom: $base-size * 3;
+  border-bottom: 1px solid $color-border;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &__title {
+    font-size: 0.85rem;
+    font-weight: $font-semibold;
+    letter-spacing: 1px;
+
+    margin-bottom: $base-size;
+    color: $color-text;
+  }
+
+  &__player {
+    margin-bottom: $base-size;
+  }
+
+  &__info {
+    @include flex(row, center, space-between);
+    font-size: 0.7rem;
+    color: $color-text-muted;
+    font-weight: $font-light;
+    letter-spacing: 0.5px;
+
+    @include responsive(mobile) {
+      @include flex(column, flex-start, flex-start);
+      gap: calc($base-size / 2);
+    }
+  }
+
+  &__categories {
+    font-style: italic;
+  }
+}

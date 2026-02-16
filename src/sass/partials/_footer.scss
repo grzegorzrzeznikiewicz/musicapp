@@ -1,0 +1,16 @@
+.footer {
+  padding: $base-size * 4 $base-size * 2;
+  text-align: center;
+  border-top: 1px solid $color-border;
+  max-width: $content-max-width;
+  margin: 0 auto;
+
+  &__text {
+    font-size: 0.7rem;
+    font-weight: $font-light;
+    letter-spacing: 1px;
+    color: $color-text-muted;
+    text-transform: lowercase;
+    font-style: italic;
+  }
+}

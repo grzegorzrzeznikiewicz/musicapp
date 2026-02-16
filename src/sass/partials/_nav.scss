@@ -1,0 +1,27 @@
+.nav {
+  @include flex(row, center, center);
+  gap: $base-size * 4;
+  padding: $base-size * 3 0;
+  border-bottom: 1px solid $color-border;
+  max-width: $content-max-width;
+  margin: 0 auto;
+
+  &__link {
+    font-size: 0.8rem;
+    font-weight: $font-medium;
+    letter-spacing: 2px;
+
+    color: $color-text-muted;
+    padding: $base-size 0;
+    transition: $transition;
+
+    &:hover,
+    &.active {
+      color: $color-text;
+    }
+  }
+
+  @include responsive(mobile) {
+    gap: $base-size * 2;
+  }
+}
